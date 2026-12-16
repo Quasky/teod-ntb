@@ -1,0 +1,41 @@
+//==============================================================================
+// MAP.STR - Custom String Table for Map
+//------------------------------------------------------------------------------
+// Notes:
+// - Each entry starts with a label (e.g., Sample:01), followed by the text in quotes.
+// - You can use up to 3 newline breaks (\n) in a single string.
+// - SCRIPT: prefixed entries are meant for use in scripting (e.g., timers or UI boxes).
+//==============================================================================
+
+//------------------------------------------------------------------------------
+// Sample simple message (no line breaks)
+//------------------------------------------------------------------------------
+SCRIPT:CINE_1
+"The Russians are moving their launchers into eastern-europe.
+\nTime for SOCOM to pay a surprise visit."
+End
+
+SCRIPT:OBJ_1
+"OBJECTIVE:
+\nDestroy the front-line SAM sites."
+End
+
+SCRIPT:OBJ_2
+"OBJECTIVE:
+\nDestroy the interior SAM sites."
+End
+
+SCRIPT:OBJ_3
+"OBJECTIVE:
+\nCapture the nucelar missile depot."
+End
+
+SCRIPT:OBJS_1
+"HINT:
+\This firebase is now under your control. It may be useful to combat the Russian forces."
+End
+
+SCRIPT:OBJS_2
+"HINT:
+\nYou can power down the main base defences by destroying their gas power plants."
+End
